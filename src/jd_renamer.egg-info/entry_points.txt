@@ -1,0 +1,2 @@
+[console_scripts]
+jd-renamer = jd_renamer.app:main
